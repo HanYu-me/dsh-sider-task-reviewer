@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 — 2026-12-18
+
+- Supported DSH versions are declared in `engines.dsh` (`>=0.2.0-rc.1 <0.4.0-0`), the field DSH checks. The range used to sit under `dsh.engines`, which DSH does not read, so it had no effect. Checked against DSH 0.3.0-rc.4: the plugin loads and its DSH APIs are unchanged.
+
 ## 0.1.4 — 2026-11-20
 
 - **The discussion looks like the sidebar's side chat.** It fills the panel under the header: your messages in bubbles on the right, the reviewer's replies across the width (Markdown: bold, code, lists, code blocks; never HTML), each review as a short line that opens its report, tool use and notes as folding lines, a shimmering status line while it answers, and a rounded composer at the bottom with the model pill, 重新开始 and a round send / stop button. Reply actions are small icon buttons (put into the input box, send directly, copy).

@@ -100,7 +100,7 @@ dsh plugin --profile web add github:HanYu-me/dsh-sider-task-reviewer
 # 桌面版：dsh plugin --profile desktop add github:HanYu-me/dsh-sider-task-reviewer
 ```
 
-需要 dsh `>= 0.2.0-rc.1 < 0.3.0`。装好后重启 dsh，或刷新页面。也可以从 [Releases](https://github.com/HanYu-me/dsh-sider-task-reviewer/releases) 下载预构建的 `dsh-sider-task-reviewer.tgz`。
+需要 dsh `>= 0.2.0-rc.1 < 0.4.0`（在 0.3.0-rc.4 上检查过）。装好后重启 dsh，或刷新页面。也可以从 [Releases](https://github.com/HanYu-me/dsh-sider-task-reviewer/releases) 下载预构建的 `dsh-sider-task-reviewer.tgz`。
 
 ## 隐私
 
